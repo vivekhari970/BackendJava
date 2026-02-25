@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: hostel_postgres
+    environment:
+      POSTGRES_PASSWORD: Viyona@2003
+      POSTGRES_DB: hostel_db
+      POSTGRES_USER: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - hostel_pgdata:/var/lib/postgresql/data
+volumes:
+  hostel_pgdata:
